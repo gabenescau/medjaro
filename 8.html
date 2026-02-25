@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- Mirrored from liberadoagora.digital/8.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 12 Feb 2026 02:35:57 GMT -->
+
+<head>
+  <meta charset="UTF-8">
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids
+    async defer></script>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '26103914679299746');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=26103914679299746&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escolha o Vencimento - Credfácil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --green-primary: #FFC600;
+      --green-dark: #cc9e00;
+      --green-darker: #997700;
+      --green-light: #fff9c4;
+      --bg: #f8f9fa;
+      --card: #fff;
+      --text: #1f2937;
+      --text-light: #6b7280;
+      --success: #16a34a;
+      --radius: 16px;
+      --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.08);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--bg) 0%, #e2e8f0 100%);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding-top: 72px;
+    }
+
+    /* HEADER */
+    /* HEADER */
+    header.header {
+      background: linear-gradient(135deg, #ffcf33, #e6b200);
+      /* Yellow Gradient */
+      padding: 16px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(10px);
+    }
+
+    .header-content {
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      max-width: 550px;
+      margin: 0 auto;
+    }
+
+    .logo-white {
+      height: 40px;
+      width: auto;
+      filter: brightness(0);
+      /* Made black */
+      opacity: 0.98;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* MAIN CONTAINER */
+    .main-container {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 550px;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      padding: 32px 24px;
+      border: 1px solid rgba(29, 196, 99, 0.08);
+      animation: slideUp 0.6s ease-out;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* SECTION */
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+      animation: fadeIn 0.4s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--text-light);
+      margin-bottom: 24px;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .user-greeting {
+      color: var(--green-primary);
+      font-weight: 700;
+    }
+
+    /* INFO CARD - COMPACTO */
+    .info-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: linear-gradient(135deg, var(--green-light), #fff9c4);
+      border: 1px solid rgba(255, 198, 0, 0.3);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+    .info-icon {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      background: linear-gradient(135deg, #FFC600, #e6b200);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .info-icon svg {
+      width: 20px;
+      height: 20px;
+      color: #000;
+    }
+
+    .info-icon.warning {
+      background: #f59e0b;
+    }
+
+    .info-text {
+      font-size: 0.85rem;
+      color: #166534;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .info-highlight {
+      font-weight: 700;
+      color: #15803d;
+    }
+
+    .info-card.warning {
+      background: linear-gradient(135deg, #fffbeb, #fef3c7);
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .info-card.warning .info-text {
+      color: #92400e;
+    }
+
+    .info-card.warning .info-highlight {
+      color: #78350f;
+    }
+
+    /* BUTTONS */
+    .btn-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .btn-primary {
+      width: 100%;
+      background: linear-gradient(135deg, #FFC600, #e6b200);
+
+      color: #000;
+      border: none;
+      padding: 16px 24px;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(29, 196, 99, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      animation: shimmer 3s infinite;
+    }
+
+    @keyframes shimmer {
+      0% {
+        left: -100%;
+      }
+
+      100% {
+        left: 100%;
+      }
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(29, 196, 99, 0.4);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-secondary {
+      background: white;
+      border: 2px solid var(--green-primary);
+      color: #000;
+    }
+
+    .btn-secondary:hover {
+      background: var(--green-light);
+    }
+
+    /* DUE DATE BUTTONS */
+    .due-date-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 18px 24px;
+    }
+
+    .due-date-number {
+      font-size: 1.8rem;
+      font-weight: 900;
+    }
+
+    .due-date-text {
+      text-align: left;
+      font-size: 0.9rem;
+      line-height: 1.3;
+    }
+
+    /* LOADING */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      backdrop-filter: blur(4px);
+    }
+
+    .loading-overlay.show {
+      display: flex;
+    }
+
+    .loading-content {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      text-align: center;
+      max-width: 300px;
+    }
+
+    .spinner {
+      width: 60px;
+      height: 60px;
+      border: 6px solid var(--green-light);
+      border-top: 6px solid var(--green-primary);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 0 auto 20px;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .loading-text {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* FOOTER */
+    footer.site-footer {
+      margin-top: auto;
+      background: linear-gradient(135deg, #FFC600, #e6b200);
+
+      color: #1f2937;
+      padding: 22px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 550px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-logo {
+      width: 40px;
+      height: auto;
+      filter: brightness(0);
+      /* Made black */
+    }
+
+    footer small {
+      font-size: 11px;
+      opacity: 0.95;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 20px;
+      }
+
+      .section-title {
+        font-size: 1.3rem;
+      }
+
+      .due-date-number {
+        font-size: 1.6rem;
+      }
+
+      .btn-primary {
+        padding: 15px 20px;
+        font-size: 1rem;
+      }
+
+      .info-card {
+        padding: 12px 14px;
+        gap: 12px;
+      }
+
+      .info-icon {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+      }
+
+      .info-icon svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .info-text {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-content" style="justify-content: center;">
+      <img src="https://i.ibb.co/dwZp5wrP/logo-cimed.png" alt="CIMED" class="logo-white">
+    </div>
+  </header>
+
+  <div class="main-container">
+    <div class="container">
+      <!-- Seção Única: Condições -->
+      <div id="condicoes-secao" class="section active">
+        <h1 class="section-title">Condições da Campanha Medjaro</h1>
+        <p class="section-subtitle">Leia atentamente antes de prosseguir</p>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <span>✔️</span>
+          </div>
+          <p class="info-text">
+            <span class="info-highlight">Campanha oficial de lançamento da CIMED</span><br>
+            Participação válida conforme critérios de elegibilidade.
+          </p>
+        </div>
+
+        <div class="info-card warning">
+          <div class="info-icon warning">
+            <span>⚠️</span>
+          </div>
+          <p class="info-text">
+            <span class="info-highlight">Vagas limitadas às 100 primeiras pessoas aprovadas</span><br>
+            A reserva poderá ser liberada caso não seja confirmada.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">
+            <span>🔒</span>
+          </div>
+          <p class="info-text">
+            <span class="info-highlight">Seus dados são protegidos</span><br>
+            Utilizamos suas informações apenas para validação e envio.
+          </p>
+        </div>
+
+        <div class="btn-grid">
+          <button class="btn-primary" onclick="redirectToNext()">
+            Li e Concordo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-content">
+      <div class="spinner"></div>
+      <p class="loading-text">Processando...</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="https://i.ibb.co/dwZp5wrP/logo-cimed.png" alt="CIMED" class="footer-logo">
+      <small style="color: black;">© 2026 CIMED INDÚSTRIA S.A.<br>02.814.497/0001-07</small>
+    </div>
+  </footer>
+
+  <script>
+    // Load user data (Optional display if needed, but not requested for this specific text)
+    // Keeping basic init just in case
+    document.addEventListener('DOMContentLoaded', () => {
+      // Any init logic
+    });
+
+    function redirectToNext() {
+      // Show loading
+      document.getElementById('loadingOverlay').classList.add('show');
+
+      // Capture current URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+
+      // Get all important params from localStorage to persist
+      const importantParams = [
+        'income', 'salaryDay', 'occupation', 'education', 'utm_source', 'utm_campaign',
+        'utm_medium', 'utm_content', 'utm_term', 'name', 'email', 'document', 'nome_mae',
+        'data_nasc', 'telephone', 'telefone', 'cpf', 'nome', 'banco', 'chave_pix',
+        'selectedLoanAmount', 'selectedInstallments', 'selectedMonthlyPayment'
+      ];
+
+      // Add localStorage params to URL
+      importantParams.forEach(param => {
+        const value = localStorage.getItem(param);
+        if (value && !urlParams.has(param)) {
+          urlParams.set(param, value);
+        }
+      });
+
+      // Build final URL
+      const finalParams = urlParams.toString();
+      const targetUrl = finalParams
+        ? `9.html?${urlParams.toString()}`
+        : '9.html';
+
+      // Redirect after 1.5 seconds
+      setTimeout(() => {
+        window.location.href = targetUrl;
+      }, 1500);
+    }
+  </script>
+</body>
+
+<!-- Mirrored from liberadoagora.digital/8.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 12 Feb 2026 02:35:57 GMT -->
+
+</html>

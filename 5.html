@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<!-- Mirrored from liberadoagora.digital/5.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 12 Feb 2026 02:35:54 GMT -->
+
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck
+        data-utmify-prevent-subids async defer></script>
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '26103914679299746');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=26103914679299746&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Termos e Condições - Credfácil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --green-primary: #FFC600;
+            --green-dark: #cc9e00;
+            --green-darker: #997700;
+            --green-light: #fff9c4;
+            --bg: #f8f9fa;
+            --card: #fff;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --success: #16a34a;
+            --danger: #ef4444;
+            --radius: 16px;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            font-family: 'Poppins', system-ui, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            min-height: 100vh;
+            padding-top: 72px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER BANCÁRIO */
+        header.header {
+            background: linear-gradient(135deg, #ffcf33, #e6b200);
+            /* Yellow Gradient */
+            padding: 16px 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .header-content {
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            max-width: 420px;
+            margin: 0 auto;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-white {
+            height: 40px;
+            width: auto;
+            filter: brightness(0);
+            /* Made black */
+            opacity: 0.98;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .user-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 2px;
+        }
+
+        .user-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: white;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 150px;
+        }
+
+        .user-cpf {
+            font-size: 11px;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.85);
+            letter-spacing: 0.3px;
+        }
+
+        .user-icon-wrapper {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            flex-shrink: 0;
+        }
+
+        .user-icon-wrapper svg {
+            width: 20px;
+            height: 20px;
+            color: white;
+            stroke-width: 2;
+        }
+
+        .container {
+            max-width: 420px;
+            margin: 0 auto;
+            padding: 20px;
+            flex: 1;
+        }
+
+        .main-content {
+            background: var(--card);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(29, 196, 99, 0.08);
+            padding: 24px 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(29, 196, 99, 0.08);
+        }
+
+        .attendant-section {
+            text-align: center;
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .attendant-photo-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 16px;
+        }
+
+        .attendant-photo {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--green-primary);
+            box-shadow: 0 4px 16px rgba(29, 196, 99, 0.3);
+        }
+
+        .top-badge {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            box-shadow: 0 4px 12px rgba(255, 215, 0, 0.5);
+            border: 2px solid #fff;
+        }
+
+        .trophy-icon {
+            font-size: 12px;
+        }
+
+        .attendant-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+        }
+
+        .attendant-title {
+            font-size: 12px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .copy-section {
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .copy-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .copy-text {
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+
+        .copy-highlight {
+            display: inline-block;
+            background: var(--green-light);
+            color: var(--green-dark);
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .benefits-box {
+            background: #f8f9fa;
+            padding: 14px 16px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .benefits-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: inline-block;
+            text-align: left;
+        }
+
+        .benefits-box li {
+            font-size: 12px;
+            line-height: 1.6;
+            color: var(--text);
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 6px;
+        }
+
+        .benefits-box li:last-child {
+            margin-bottom: 0;
+        }
+
+        .benefits-box li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--green-primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .btn-custom {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #FFC600, #e6b200);
+
+            color: #000;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-custom:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(29, 196, 99, 0.3);
+        }
+
+        .btn-custom::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-custom:hover::after {
+            left: 100%;
+        }
+
+        .btn-custom:active {
+            transform: translateY(0);
+        }
+
+        .time-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--green-light);
+            color: var(--green-dark);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin: 12px auto 16px;
+        }
+
+        .time-badge svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        /* FOOTER */
+        footer.site-footer {
+            margin-top: auto;
+            background: linear-gradient(135deg, #FFC600, #e6b200);
+
+            color: #1f2937;
+            padding: 22px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .footer-inner {
+            max-width: 420px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-logo {
+            width: 40px;
+            height: auto;
+            filter: brightness(0);
+            /* Made black */
+        }
+
+        footer small {
+            font-size: 11px;
+            opacity: 0.95
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content" style="justify-content: center;">
+            <img src="https://i.ibb.co/dwZp5wrP/logo-cimed.png" alt="CIMED" class="logo-white">
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="attendant-section">
+                <div class="attendant-photo-wrapper">
+                    <img src="https://i.ibb.co/6cjxfZZJ/atendente.png" alt="Marcela Torres" class="attendant-photo">
+                    <div class="top-badge">
+                        <span class="trophy-icon">🏆</span>
+                        <span>TOP 1</span>
+                    </div>
+                </div>
+                <h2 class="attendant-name">Marcela Torres</h2>
+                <p class="attendant-title">Top 1 Atendente 2026
+            </div>
+
+            <div class="copy-section">
+                <h3 class="copy-title">Fale com nossa especialista Top 1 e finalize em menos de 2 minutos!</h3>
+
+                <div class="time-badge pulse">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span>Apenas 4 perguntas</span>
+                </div>
+
+                <p class="copy-text">
+                    Processo rápido, seguro e sem complicação.
+                </p>
+            </div>
+
+            <div class="benefits-box">
+                <ul>
+                    <li>Restam poucas unidades disponíveis</li>
+                    <li>A especialista irá confirmar sua participação</li>
+                    <li>Confirmação necessária para garantir seu MEDJARO</li>
+                </ul>
+            </div>
+
+            <button class="btn-custom" onclick="redirectToNext()">
+                Prosseguir com Marcela Torres →
+            </button>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <img src="https://i.ibb.co/dwZp5wrP/logo-cimed.png" alt="CIMED" class="footer-logo">
+            <small style="color: black;">© 2026 CIMED INDÚSTRIA S.A.<br>
+                02.814.497/0001-07</small>
+        </div>
+    </footer>
+
+    <script>
+        // Carrega dados do usuário do localStorage
+        function loadUserData() {
+            const nome = localStorage.getItem('nome');
+            const cpf = localStorage.getItem('cpf');
+
+            // Atualiza nome
+            if (nome) {
+                // Pega primeiro e último nome se houver
+                const nomes = nome.trim().split(' ');
+                const primeiroNome = nomes[0];
+                const ultimoNome = nomes.length > 1 ? nomes[nomes.length - 1] : '';
+                const nomeExibicao = ultimoNome ? `${primeiroNome} ${ultimoNome}` : primeiroNome;
+
+                document.getElementById('userName').textContent = nomeExibicao;
+            } else {
+                document.getElementById('userName').textContent = 'Usuário';
+            }
+
+            // Atualiza CPF (mascara parcial para segurança)
+            if (cpf) {
+                const cpfLimpo = cpf.replace(/\D/g, '');
+                if (cpfLimpo.length === 11) {
+                    // Mostra apenas os 3 primeiros e 2 últimos dígitos: 123.***.***-45
+                    const cpfMascarado = `${cpfLimpo.substring(0, 3)}.***.***-${cpfLimpo.substring(9, 11)}`;
+                    document.getElementById('userCpf').textContent = cpfMascarado;
+                }
+            }
+        }
+
+        // Carrega ao abrir a página
+        document.addEventListener('DOMContentLoaded', loadUserData);
+
+        function redirectToNext() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const utmParams = urlParams.toString();
+
+            let redirectUrl = '6.html';
+            if (utmParams) {
+                redirectUrl += '?' + utmParams;
+            }
+
+            window.location.href = redirectUrl;
+        }
+    </script>
+</body>
+
+<!-- Mirrored from liberadoagora.digital/5.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 12 Feb 2026 02:35:55 GMT -->
+
+</html>
